@@ -1,9 +1,12 @@
 # Okey Blast
 
-> Okey Blast, okey taşlarıyla oynanan tek kişilik bir bulmaca (puzzle) oyunudur. Oyuncu taş gruplarını 8x8 masaya yerleştirir; aynı renkte sıralı 3+ taş (seri) veya aynı sayıda farklı renkte 3+ taş (per) anında patlar. 12 bölüm, Sonsuz ve Zen modu, Türkçe ve İngilizce. Android ve iPhone için hazırlanıyor, henüz mağazada değil.
+> Okey Blast, okey taşlarıyla oynanan tek kişilik bir bulmaca (puzzle) oyunudur. Oyuncu taş gruplarını 8x8 masaya yerleştirir; aynı renkte sıralı 3+ taş (seri) veya aynı sayıda farklı renkte 3+ taş (per) anında patlar. 12 bölüm, Sonsuz ve Zen modu, Türkçe ve İngilizce. Android (Google Play) ve iPhone (App Store) için ücretsiz. App Store: https://apps.apple.com/tr/app/id6792931450 Google Play: https://play.google.com/store/apps/details?id=com.evren.okeyblast
 
 ## Sayfalar
 
+- [Okey nasıl oynanır? Yeni başlayanlar için adım adım kurallar](https://atakankartli.github.io/okey-blast-site/blog/okey-nasil-oynanir.html): Okey nasıl oynanır: taşların dağıtımı, gösterge ve okey, taş çekip atma, seri ve per, eli bitirme ve puanlama. Yeni başlayanlar için sade anlatım.
+- [Okey takımında kaç taş var? 106 taşın dağılımı](https://atakankartli.github.io/okey-blast-site/blog/okey-tasi-kac-tane.html): Okey takımında 106 taş vardır: 4 renk, 1'den 13'e sayılar, her taştan iki tane ve 2 sahte okey. Dağıtımdan sonra ortada kaç taş kalır, hepsi burada.
+- [Okey Blast taş setleri: Klasik Okey'den İznik'e](https://atakankartli.github.io/okey-blast-site/blog/okey-blast-tas-setleri.html): Okey Blast'ta taşların görünüşünü değiştir: Lokum, Klasik Okey, İznik, Rose Gold, Jelly Pop, Neon Nights ve diğer taş setleri tek tek.
 - [Okey bulmaca oyunu: okey taşlarıyla oynanan puzzle nasıl olur?](https://atakankartli.github.io/okey-blast-site/blog/okey-bulmaca-oyunu.html): Okey bulmaca oyunu nedir, klasik okeyden farkı ne? Seri ve per kurallarıyla oynanan tek kişilik okey puzzle oyunu Okey Blast'ı örneklerle anlattık.
 - [Okeyde per ve seri nedir? Örneklerle dizme kuralları](https://atakankartli.github.io/okey-blast-site/blog/okey-per-seri-nedir.html): Okeyde per ve seri nasıl yapılır, 12-13-1 geçerli mi, okey taşı ve gösterge nedir? Okey dizme kurallarını örneklerle kısa ve net anlattık.
 - [Tek kişilik okey oyunu: rakip beklemeden, internetsiz okey keyfi](https://atakankartli.github.io/okey-blast-site/blog/tek-kisilik-okey-oyunu.html): Dört kişi toplamadan okey oynamak mümkün mü? Tek kişilik okey seçeneklerini ve okey taşlarıyla oynanan internetsiz bulmaca oyunu Okey Blast'ı anlattık.

@@ -35,3 +35,7 @@ footer .in{max-width:760px;margin:0 auto;padding:20px;font-size:14px;color:var(-
 .hero{display:flex;gap:24px;align-items:center;flex-wrap:wrap}
 .hero .txt{flex:1 1 320px}
 .hero figure{flex:0 1 300px;margin:0}
+.store{display:flex;gap:10px;flex-wrap:wrap;margin:1em 0}
+.btn{display:inline-block;background:#3b1f5c;color:#fff!important;text-decoration:none;font-weight:700;border-radius:14px;padding:10px 18px}
+.btn:hover{background:#8656bd}
+.shots{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:10px;margin:1em 0}.shots img{width:100%;height:auto;border-radius:14px}
