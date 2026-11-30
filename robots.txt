@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://atakankartli.github.io/okey-blast-site/sitemap.xml

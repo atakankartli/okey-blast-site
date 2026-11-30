@@ -1,0 +1,37 @@
+:root{--ink:#3b1f5c;--muted:#6d5a86;--pink:#e2457a;--lilac:#8656bd;--bg:#fff7fb;--card:#fff;--line:#f0d8ea;--lime:#5cbf1e}
+*{box-sizing:border-box}
+body{margin:0;font-family:-apple-system,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;color:var(--ink);background:var(--bg);line-height:1.7;font-size:17px}
+a{color:var(--pink)}
+header.top{background:linear-gradient(135deg,#8656bd,#c77fc9 60%,#f4a98e);color:#fff}
+header.top .in{max-width:760px;margin:0 auto;padding:14px 20px;display:flex;align-items:center;gap:12px}
+header.top a{color:#fff;text-decoration:none;font-weight:700}
+header.top img{width:40px;height:40px;border-radius:10px}
+header.top nav{margin-left:auto;display:flex;gap:16px;font-size:15px}
+main{max-width:760px;margin:0 auto;padding:24px 20px 48px}
+h1{font-size:2rem;line-height:1.25;margin:.4em 0 .5em}
+h2{font-size:1.4rem;margin:1.8em 0 .5em}
+h3{font-size:1.12rem;margin:1.4em 0 .3em}
+.lead{font-size:1.12rem;color:var(--muted)}
+.meta{font-size:14px;color:var(--muted)}
+figure{margin:1.6em 0;text-align:center}
+figure img{max-width:100%;height:auto;border-radius:18px;box-shadow:0 8px 28px rgba(80,30,110,.18)}
+figure.phone img{max-width:340px}
+figcaption{font-size:14px;color:var(--muted);margin-top:.5em}
+.box{background:var(--card);border:2px solid var(--line);border-radius:18px;padding:16px 20px;margin:1.4em 0}
+.cta{background:linear-gradient(135deg,#fff,#fdeaf4);border:2px solid #f3c4dc;border-radius:20px;padding:18px 22px;margin:2em 0}
+.cta b{color:var(--lilac)}
+.pill{display:inline-block;background:var(--lime);color:#fff;font-weight:700;border-radius:999px;padding:4px 12px;font-size:14px}
+table{border-collapse:collapse;width:100%;margin:1em 0;font-size:15px}
+th,td{border:1px solid var(--line);padding:8px 10px;text-align:left;vertical-align:top}
+th{background:#fbeaf5}
+.cards{display:grid;gap:14px;margin:1em 0}
+.cards a{display:block;background:#fff;border:2px solid var(--line);border-radius:16px;padding:14px 18px;text-decoration:none;color:var(--ink)}
+.cards a b{color:var(--pink);font-size:1.08rem}
+.cards a span{display:block;color:var(--muted);font-size:15px}
+.tiles{font-weight:700;letter-spacing:.02em}
+.r{color:#d42a4b}.b{color:#1683d1}.g{color:#3f9a12}.y{color:#b86a00}.k{color:#222}
+footer{border-top:1px solid var(--line);margin-top:24px}
+footer .in{max-width:760px;margin:0 auto;padding:20px;font-size:14px;color:var(--muted)}
+.hero{display:flex;gap:24px;align-items:center;flex-wrap:wrap}
+.hero .txt{flex:1 1 320px}
+.hero figure{flex:0 1 300px;margin:0}

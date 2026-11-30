@@ -1,0 +1,10 @@
+# Okey Blast
+
+> Okey Blast, okey taşlarıyla oynanan tek kişilik bir bulmaca (puzzle) oyunudur. Oyuncu taş gruplarını 8x8 masaya yerleştirir; aynı renkte sıralı 3+ taş (seri) veya aynı sayıda farklı renkte 3+ taş (per) anında patlar. 12 bölüm, Sonsuz ve Zen modu, Türkçe ve İngilizce. Android ve iPhone için hazırlanıyor, henüz mağazada değil.
+
+## Sayfalar
+
+- [Okey bulmaca oyunu: okey taşlarıyla oynanan puzzle nasıl olur?](https://atakankartli.github.io/okey-blast-site/blog/okey-bulmaca-oyunu.html): Okey bulmaca oyunu nedir, klasik okeyden farkı ne? Seri ve per kurallarıyla oynanan tek kişilik okey puzzle oyunu Okey Blast'ı örneklerle anlattık.
+- [Okeyde per ve seri nedir? Örneklerle dizme kuralları](https://atakankartli.github.io/okey-blast-site/blog/okey-per-seri-nedir.html): Okeyde per ve seri nasıl yapılır, 12-13-1 geçerli mi, okey taşı ve gösterge nedir? Okey dizme kurallarını örneklerle kısa ve net anlattık.
+- [Tek kişilik okey oyunu: rakip beklemeden, internetsiz okey keyfi](https://atakankartli.github.io/okey-blast-site/blog/tek-kisilik-okey-oyunu.html): Dört kişi toplamadan okey oynamak mümkün mü? Tek kişilik okey seçeneklerini ve okey taşlarıyla oynanan internetsiz bulmaca oyunu Okey Blast'ı anlattık.
+- [Okey puzzle oyununda yüksek puan: 8 ipucu](https://atakankartli.github.io/okey-blast-site/blog/okey-blast-ipuclari.html): Okey Blast'ta masayı tıkamadan seri ve per kurmak, altın taşları kırmak, jokeri ve göstergeyi doğru kullanmak için 8 pratik ipucu.
