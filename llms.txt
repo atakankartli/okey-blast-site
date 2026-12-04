@@ -4,6 +4,7 @@
 
 ## Sayfalar
 
+- [101 okey ile okey arasındaki fark nedir? Kurallar, el açma ve puanlama](https://atakankartli.github.io/okey-blast-site/blog/101-okey-ile-okey-farki.html): 101 okey ile normal okey arasındaki farklar: dağıtılan taş sayısı, 101 puanla el açma, işleme, çift açma ve puanlama. İki oyunu yan yana karşılaştırdık.
 - [Okeyde gösterge nedir? Okey taşı nasıl bulunur, gösterge nasıl gösterilir](https://atakankartli.github.io/okey-blast-site/blog/okeyde-gosterge-nedir.html): Okeyde gösterge, dağıtımdan sonra açılan ve o elin okey taşını belirleyen taştır. Okey nasıl bulunur, gösterge ne zaman gösterilir, kaç puan yazılır, burada.
 - [Okeyde çifte gitmek nedir? Kuralları, puanı ve doğru zamanı](https://atakankartli.github.io/okey-blast-site/blog/okeyde-cifte-gitmek-nedir.html): Okeyde çifte gitmek, eli seri ve per yerine yedi çiftle bitirmeye oynamaktır. Çift nedir, okey çiftte nasıl kullanılır, çifte ne zaman gidilir, hepsi burada.
 - [Okey nasıl oynanır? Yeni başlayanlar için adım adım kurallar](https://atakankartli.github.io/okey-blast-site/blog/okey-nasil-oynanir.html): Okey nasıl oynanır: taşların dağıtımı, gösterge ve okey, taş çekip atma, seri ve per, eli bitirme ve puanlama. Yeni başlayanlar için sade anlatım.
