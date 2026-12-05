@@ -4,6 +4,7 @@
 
 ## Sayfalar
 
+- [Okey puan hesaplama: kim kaç puan düşer, oyun ne zaman biter?](https://atakankartli.github.io/okey-blast-site/blog/okey-puan-hesaplama.html): Okey puan hesaplama rehberi: normal bitişte 2, okey atarak ya da çifte bitişte 4, çifte ve okeyle 8 puan. Gösterge cezası, başlangıç puanı ve örnek hesap.
 - [Okey terimleri sözlüğü: ıstakadan sahte okeye 20 kavram](https://atakankartli.github.io/okey-blast-site/blog/okey-terimleri-sozlugu.html): Okey terimleri tek sayfada: ıstaka, gösterge, okey, sahte okey, per, seri, çifte gitmek, el açmak, işlemek ve daha fazlası. Kısa ve örnekli okey sözlüğü.
 - [101 okey ile okey arasındaki fark nedir? Kurallar, el açma ve puanlama](https://atakankartli.github.io/okey-blast-site/blog/101-okey-ile-okey-farki.html): 101 okey ile normal okey arasındaki farklar: dağıtılan taş sayısı, 101 puanla el açma, işleme, çift açma ve puanlama. İki oyunu yan yana karşılaştırdık.
 - [Okeyde gösterge nedir? Okey taşı nasıl bulunur, gösterge nasıl gösterilir](https://atakankartli.github.io/okey-blast-site/blog/okeyde-gosterge-nedir.html): Okeyde gösterge, dağıtımdan sonra açılan ve o elin okey taşını belirleyen taştır. Okey nasıl bulunur, gösterge ne zaman gösterilir, kaç puan yazılır, burada.
