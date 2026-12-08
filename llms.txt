@@ -4,6 +4,7 @@
 
 ## Sayfalar
 
+- [Okeyde el açmak nedir? 101 okey el açma kuralları ve hesaplama](https://atakankartli.github.io/okey-blast-site/blog/okeyde-el-acmak.html): Okeyde el açmak ne demek, 101 okeyde el nasıl açılır ve kaç çift gerekir? Seri, per ve 101 puan hesabı, işler taş kuralları ve pratik ipuçları.
 - [Sahte okey nedir? Nasıl kullanılır, gerçek okeyden farkı ne?](https://atakankartli.github.io/okey-blast-site/blog/sahte-okey-nedir.html): Sahte okey nedir, nasıl kullanılır ve gerçek okeyden farkı ne? Örneklerle sahte okey kuralları, 101 okeydeki yeri ve sık yapılan hatalar.
 - [Okey taktikleri: hangi taşı atmalı, hangisini elde tutmalısın?](https://atakankartli.github.io/okey-blast-site/blog/okey-taktikleri.html): Okey taktikleri rehberi: hangi taş atılır, hangi taş tutulur, rakibin topladığı taş nasıl anlaşılır, okey taşı ne zaman saklanır. Pratik ve kısa ipuçları.
 - [Okey puan hesaplama: kim kaç puan düşer, oyun ne zaman biter?](https://atakankartli.github.io/okey-blast-site/blog/okey-puan-hesaplama.html): Okey puan hesaplama rehberi: normal bitişte 2, okey atarak ya da çifte bitişte 4, çifte ve okeyle 8 puan. Gösterge cezası, başlangıç puanı ve örnek hesap.
