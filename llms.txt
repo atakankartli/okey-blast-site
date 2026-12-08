@@ -4,6 +4,7 @@
 
 ## Sayfalar
 
+- [Sahte okey nedir? Nasıl kullanılır, gerçek okeyden farkı ne?](https://atakankartli.github.io/okey-blast-site/blog/sahte-okey-nedir.html): Sahte okey nedir, nasıl kullanılır ve gerçek okeyden farkı ne? Örneklerle sahte okey kuralları, 101 okeydeki yeri ve sık yapılan hatalar.
 - [Okey taktikleri: hangi taşı atmalı, hangisini elde tutmalısın?](https://atakankartli.github.io/okey-blast-site/blog/okey-taktikleri.html): Okey taktikleri rehberi: hangi taş atılır, hangi taş tutulur, rakibin topladığı taş nasıl anlaşılır, okey taşı ne zaman saklanır. Pratik ve kısa ipuçları.
 - [Okey puan hesaplama: kim kaç puan düşer, oyun ne zaman biter?](https://atakankartli.github.io/okey-blast-site/blog/okey-puan-hesaplama.html): Okey puan hesaplama rehberi: normal bitişte 2, okey atarak ya da çifte bitişte 4, çifte ve okeyle 8 puan. Gösterge cezası, başlangıç puanı ve örnek hesap.
 - [Okey terimleri sözlüğü: ıstakadan sahte okeye 20 kavram](https://atakankartli.github.io/okey-blast-site/blog/okey-terimleri-sozlugu.html): Okey terimleri tek sayfada: ıstaka, gösterge, okey, sahte okey, per, seri, çifte gitmek, el açmak, işlemek ve daha fazlası. Kısa ve örnekli okey sözlüğü.
