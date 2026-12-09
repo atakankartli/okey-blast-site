@@ -4,6 +4,7 @@
 
 ## Sayfalar
 
+- [Rummikub ve okey farkı: kurallar, taş sayısı ve oynanış karşılaştırması](https://atakankartli.github.io/okey-blast-site/blog/rummikub-ve-okey-farki.html): Rummikub ile okey arasındaki farklar neler? Taş sayısı, joker kullanımı, el açma, masa dizilimi ve puanlama farklarını örneklerle karşılaştırdık.
 - [Okeyi atarak bitirmek nedir? Kuralları, puanı ve stratejisi](https://atakankartli.github.io/okey-blast-site/blog/okeyi-atarak-bitirmek.html): Okeyi atarak bitirmek ne demek, kaç puan düşer, 101 okeyde kaç ceza yazar? Çifte okeyle bitiş, sahte okey farkı ve ne zaman okey beklenir, hepsi burada.
 - [Okeyde el açmak nedir? 101 okey el açma kuralları ve hesaplama](https://atakankartli.github.io/okey-blast-site/blog/okeyde-el-acmak.html): Okeyde el açmak ne demek, 101 okeyde el nasıl açılır ve kaç çift gerekir? Seri, per ve 101 puan hesabı, işler taş kuralları ve pratik ipuçları.
 - [Sahte okey nedir? Nasıl kullanılır, gerçek okeyden farkı ne?](https://atakankartli.github.io/okey-blast-site/blog/sahte-okey-nedir.html): Sahte okey nedir, nasıl kullanılır ve gerçek okeyden farkı ne? Örneklerle sahte okey kuralları, 101 okeydeki yeri ve sık yapılan hatalar.
