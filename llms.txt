@@ -4,6 +4,7 @@
 
 ## Sayfalar
 
+- [Tavla ve okey karşılaştırması: hangisi daha zor, farkları neler?](https://atakankartli.github.io/okey-blast-site/blog/tavla-ve-okey-karsilastirmasi.html): Tavla ile okey arasındaki farklar neler, hangisi daha zor ve hangisinde şans daha etkili? Oyuncu sayısı, strateji, süre ve kural karşılaştırması.
 - [Okey oyununun tarihi: okey nereden geldi, nasıl ortaya çıktı?](https://atakankartli.github.io/okey-blast-site/blog/okey-oyununun-tarihi.html): Okey oyununun tarihi nedir, okey nereden geldi? Rummy, Mahjong ve Rummikub bağından Türkiye'deki kahvehane kültürüne kadar okeyin öyküsünü anlattık.
 - [İnternetsiz oynanan zeka oyunları: metroda, uçakta ve molada hangi türler seçilir?](https://atakankartli.github.io/okey-blast-site/blog/internetsiz-oynanan-zeka-oyunlari.html): İnternetsiz oynanan zeka oyunları nelerdir? Sayı, kelime, şekil ve okey taşı bulmacaları ile gerçekten çevrimdışı çalışan mobil oyun seçme rehberi.
 - [Rummikub ve okey farkı: kurallar, taş sayısı ve oynanış karşılaştırması](https://atakankartli.github.io/okey-blast-site/blog/rummikub-ve-okey-farki.html): Rummikub ile okey arasındaki farklar neler? Taş sayısı, joker kullanımı, el açma, masa dizilimi ve puanlama farklarını örneklerle karşılaştırdık.
