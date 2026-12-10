@@ -4,6 +4,7 @@
 
 ## Sayfalar
 
+- [Okey oyununun tarihi: okey nereden geldi, nasıl ortaya çıktı?](https://atakankartli.github.io/okey-blast-site/blog/okey-oyununun-tarihi.html): Okey oyununun tarihi nedir, okey nereden geldi? Rummy, Mahjong ve Rummikub bağından Türkiye'deki kahvehane kültürüne kadar okeyin öyküsünü anlattık.
 - [İnternetsiz oynanan zeka oyunları: metroda, uçakta ve molada hangi türler seçilir?](https://atakankartli.github.io/okey-blast-site/blog/internetsiz-oynanan-zeka-oyunlari.html): İnternetsiz oynanan zeka oyunları nelerdir? Sayı, kelime, şekil ve okey taşı bulmacaları ile gerçekten çevrimdışı çalışan mobil oyun seçme rehberi.
 - [Rummikub ve okey farkı: kurallar, taş sayısı ve oynanış karşılaştırması](https://atakankartli.github.io/okey-blast-site/blog/rummikub-ve-okey-farki.html): Rummikub ile okey arasındaki farklar neler? Taş sayısı, joker kullanımı, el açma, masa dizilimi ve puanlama farklarını örneklerle karşılaştırdık.
 - [Okeyi atarak bitirmek nedir? Kuralları, puanı ve stratejisi](https://atakankartli.github.io/okey-blast-site/blog/okeyi-atarak-bitirmek.html): Okeyi atarak bitirmek ne demek, kaç puan düşer, 101 okeyde kaç ceza yazar? Çifte okeyle bitiş, sahte okey farkı ve ne zaman okey beklenir, hepsi burada.
