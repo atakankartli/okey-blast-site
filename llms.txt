@@ -4,6 +4,7 @@
 
 ## Sayfalar
 
+- [Aile ile oynanacak masa oyunları: her yaşa uygun 8 klasik ve seçim rehberi](https://atakankartli.github.io/okey-blast-site/blog/aile-ile-oynanacak-masa-oyunlari.html): Aile ile oynanacak masa oyunları nelerdir? Okey, Rummikub, kelime ve kart oyunlarını oyuncu sayısı, yaş aralığı ve oyun süresine göre karşılaştırdık.
 - [Tavla ve okey karşılaştırması: hangisi daha zor, farkları neler?](https://atakankartli.github.io/okey-blast-site/blog/tavla-ve-okey-karsilastirmasi.html): Tavla ile okey arasındaki farklar neler, hangisi daha zor ve hangisinde şans daha etkili? Oyuncu sayısı, strateji, süre ve kural karşılaştırması.
 - [Okey oyununun tarihi: okey nereden geldi, nasıl ortaya çıktı?](https://atakankartli.github.io/okey-blast-site/blog/okey-oyununun-tarihi.html): Okey oyununun tarihi nedir, okey nereden geldi? Rummy, Mahjong ve Rummikub bağından Türkiye'deki kahvehane kültürüne kadar okeyin öyküsünü anlattık.
 - [İnternetsiz oynanan zeka oyunları: metroda, uçakta ve molada hangi türler seçilir?](https://atakankartli.github.io/okey-blast-site/blog/internetsiz-oynanan-zeka-oyunlari.html): İnternetsiz oynanan zeka oyunları nelerdir? Sayı, kelime, şekil ve okey taşı bulmacaları ile gerçekten çevrimdışı çalışan mobil oyun seçme rehberi.
